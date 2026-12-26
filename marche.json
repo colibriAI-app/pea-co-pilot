@@ -1,12 +1,12 @@
 {
-  "majISO": "2026-12-23",
+  "majISO": "2026-12-26",
   "rates": {
     "bce": 2.75,
-    "bceRefi": 2.90,
-    "oat10": 4.70,
-    "bund10": 3.26,
-    "spreadOatBund": 144,
-    "maj": "23/12/2026",
+    "bceRefi": 2.9,
+    "oat10": 4.82,
+    "bund10": 3.3,
+    "spreadOatBund": 152,
+    "maj": "26/12/2026",
     "prochaineBCE": "03/02/2027"
   },
   "inflSpot": 3.1
